@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 96" width="960" height="96" role="img" aria-label="把复杂的系统拆开，慢慢做成可靠的东西 · wuwei103">
+  <defs>
+    <linearGradient id="fBgD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="50%" stop-color="#0E172E"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </linearGradient>
+    <linearGradient id="fLineD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00F5FF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#FF2E97" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FF2E97" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fTextD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#F9A8D4"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    @keyframes pulseL { 0% { stroke-dashoffset: 260; } 100% { stroke-dashoffset: 0; } }
+    @keyframes pulseR { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 260; } }
+    .pL { stroke-dasharray: 28 232; animation: pulseL 3s linear infinite; }
+    .pR { stroke-dasharray: 28 232; animation: pulseR 3s linear infinite; }
+  </style>
+
+  <rect x="2" y="2" width="956" height="92" rx="14" fill="url(#fBgD)" stroke="url(#fLineD)" stroke-width="1.4"/>
+
+  <!-- Left & Right Animated Signal Traces -->
+  <path d="M 28 48 H 150 L 166 32 H 236" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+  <path class="pL" d="M 28 48 H 150 L 166 32 H 236" fill="none" stroke="#00F5FF" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="28" cy="48" r="3.5" fill="#00F5FF"/>
+  <circle cx="236" cy="32" r="3.5" fill="#00F5FF"/>
+
+  <path d="M 932 48 H 810 L 794 32 H 724" fill="none" stroke="#3B1F4A" stroke-width="2"/>
+  <path class="pR" d="M 932 48 H 810 L 794 32 H 724" fill="none" stroke="#FF2E97" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="932" cy="48" r="3.5" fill="#FF2E97"/>
+  <circle cx="724" cy="32" r="3.5" fill="#FF2E97"/>
+
+  <!-- Motto -->
+  <text x="480" y="42" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="url(#fTextD)">「 把复杂的系统拆开，慢慢做成可靠的东西 」</text>
+  <text x="480" y="68" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8" letter-spacing="1.4">SIGNAL LOCKED // WUWEI103 · 五味 // KEEP BUILDING</text>
+</svg>

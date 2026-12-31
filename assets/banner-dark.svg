@@ -1,0 +1,325 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="wuwei103 · 五味 — 嵌入式工程师 · MCU 固件 × AI 工具 × Web 交互">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="48%" stop-color="#0C1326"/>
+      <stop offset="100%" stop-color="#090B1A"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowMagenta" cx="84%" cy="78%" r="45%">
+      <stop offset="0%" stop-color="#FF2E97" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#FF2E97" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="62%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="295" y2="0">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="52%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FF2E97"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FF2E97" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="chipBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#FF2E97"/>
+    </linearGradient>
+
+    <linearGradient id="chipBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141E36"/>
+      <stop offset="100%" stop-color="#0B1121"/>
+    </linearGradient>
+
+    <linearGradient id="scopeBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#091325" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#10142C" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <pattern id="gridDark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#18243E" stroke-width="0.8"/>
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+
+    <filter id="neonCyan" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="neonSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="956" height="296" rx="18"/>
+    </clipPath>
+
+    <clipPath id="scopeClip">
+      <rect x="116" y="200" width="410" height="36" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.85); }
+    }
+    @keyframes flowCyan {
+      0% { stroke-dashoffset: 340; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes flowMagenta {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 340; }
+    }
+    @keyframes flowGold {
+      0% { stroke-dashoffset: 280; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes waveShift {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-120px); }
+    }
+    @keyframes waveShiftSlow {
+      0% { transform: translateX(-120px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes txBlink {
+      0%, 15%, 35%, 100% { opacity: 0.25; }
+      20%, 30% { opacity: 1; }
+    }
+    @keyframes rxBlink {
+      0%, 55%, 75%, 100% { opacity: 0.25; }
+      60%, 70% { opacity: 1; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateY(-40px); opacity: 0; }
+      15% { opacity: 0.35; }
+      85% { opacity: 0.35; }
+      100% { transform: translateY(310px); opacity: 0; }
+    }
+
+    .cursor { animation: blinkCursor 1.05s steps(1) infinite; }
+    .dot-online { transform-box: fill-box; transform-origin: center; animation: pulseDot 2s ease-in-out infinite; }
+    .pulse-cyan { stroke-dasharray: 34 306; animation: flowCyan 3.2s linear infinite; }
+    .pulse-cyan-2 { stroke-dasharray: 28 312; animation: flowCyan 4.1s linear infinite; animation-delay: -1.4s; }
+    .pulse-mag { stroke-dasharray: 30 310; animation: flowMagenta 3.6s linear infinite; }
+    .pulse-gold { stroke-dasharray: 24 256; animation: flowGold 4.6s linear infinite; animation-delay: -0.9s; }
+    .wave-1 { animation: waveShift 2.8s linear infinite; }
+    .wave-2 { animation: waveShiftSlow 4.2s linear infinite; }
+    .led-tx { animation: txBlink 1.8s infinite; }
+    .led-rx { animation: rxBlink 2.3s infinite; }
+    .sweep { animation: scanSweep 6s linear infinite; }
+  </style>
+
+  <!-- Main Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="956" height="296" rx="18" fill="url(#bgDark)"/>
+    <rect x="2" y="2" width="956" height="296" fill="url(#gridDark)"/>
+    <rect x="2" y="2" width="956" height="296" fill="url(#glowCyan)"/>
+    <rect x="2" y="2" width="956" height="296" fill="url(#glowMagenta)"/>
+    <rect x="2" y="2" width="956" height="296" fill="url(#glowViolet)"/>
+    <rect x="2" y="2" width="956" height="296" fill="url(#scanlines)"/>
+
+    <!-- Subtle Animated Scan Sweep -->
+    <rect class="sweep" x="0" y="0" width="960" height="22" fill="#00F5FF" fill-opacity="0.06"/>
+
+    <!-- Background Decorative PCB Traces (Right Region) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Base Dim Traces -->
+      <path d="M 670 115 H 626 L 606 95 H 566" stroke="#1E3A5F" stroke-width="2.2"/>
+      <path d="M 670 151 H 612 L 594 169 H 560" stroke="#3B1F4A" stroke-width="2.2"/>
+      <path d="M 670 187 H 634 L 614 207 V 256 H 572" stroke="#3D3018" stroke-width="2.2"/>
+      <path d="M 730 76 V 52 H 644 L 626 34 H 566" stroke="#1E3A5F" stroke-width="2.2"/>
+      <path d="M 790 76 V 48 H 866 L 892 74 H 956" stroke="#3B1F4A" stroke-width="2.2"/>
+      <path d="M 850 133 H 896 L 916 113 H 956" stroke="#1E3A5F" stroke-width="2.2"/>
+      <path d="M 850 169 H 904 L 924 189 H 956" stroke="#3D3018" stroke-width="2.2"/>
+      <path d="M 850 205 H 886 L 908 227 V 274 H 956" stroke="#3B1F4A" stroke-width="2.2"/>
+      <path d="M 750 244 V 272 H 662 L 642 292" stroke="#1E3A5F" stroke-width="2.2"/>
+      <path d="M 790 244 V 264 H 854 L 876 286" stroke="#3D3018" stroke-width="2.2"/>
+
+      <!-- Animated Signal Pulses -->
+      <path class="pulse-cyan" d="M 670 115 H 626 L 606 95 H 566" stroke="#00F5FF" stroke-width="2.6" filter="url(#neonCyan)"/>
+      <path class="pulse-mag" d="M 670 151 H 612 L 594 169 H 560" stroke="#FF2E97" stroke-width="2.6" filter="url(#neonCyan)"/>
+      <path class="pulse-gold" d="M 670 187 H 634 L 614 207 V 256 H 572" stroke="#F59E0B" stroke-width="2.4"/>
+      <path class="pulse-cyan-2" d="M 730 76 V 52 H 644 L 626 34 H 566" stroke="#00F5FF" stroke-width="2.6" filter="url(#neonCyan)"/>
+      <path class="pulse-mag" d="M 790 76 V 48 H 866 L 892 74 H 956" stroke="#FF2E97" stroke-width="2.6" filter="url(#neonCyan)"/>
+      <path class="pulse-cyan" d="M 850 133 H 896 L 916 113 H 956" stroke="#00F5FF" stroke-width="2.6" filter="url(#neonCyan)"/>
+      <path class="pulse-gold" d="M 850 169 H 904 L 924 189 H 956" stroke="#F59E0B" stroke-width="2.4"/>
+      <path class="pulse-cyan-2" d="M 750 244 V 272 H 662 L 642 292" stroke="#00F5FF" stroke-width="2.6"/>
+    </g>
+
+    <!-- PCB Vias & Solder Pads -->
+    <g>
+      <circle cx="566" cy="95" r="4.5" fill="#0B1121" stroke="#00F5FF" stroke-width="2"/>
+      <circle cx="560" cy="169" r="4.5" fill="#0B1121" stroke="#FF2E97" stroke-width="2"/>
+      <circle cx="572" cy="256" r="4.5" fill="#0B1121" stroke="#F59E0B" stroke-width="2"/>
+      <circle cx="644" cy="52" r="4" fill="#F59E0B"/>
+      <circle cx="866" cy="48" r="4" fill="#FF2E97"/>
+      <circle cx="896" cy="133" r="4" fill="#00F5FF"/>
+      <circle cx="904" cy="169" r="4" fill="#F59E0B"/>
+      <circle cx="886" cy="205" r="4" fill="#FF2E97"/>
+      <circle cx="662" cy="272" r="4" fill="#00F5FF"/>
+      <circle cx="854" cy="264" r="4" fill="#F59E0B"/>
+    </g>
+
+    <!-- Tiny PCB Silkscreen Callouts -->
+    <text x="576" y="72" class="mono" font-size="10" fill="#38BDF8" fill-opacity="0.72">0x08008000</text>
+    <text x="866" y="96" class="mono" font-size="10" fill="#F472B6" fill-opacity="0.72">DMA:OK</text>
+    <text x="854" y="254" class="mono" font-size="10" fill="#FBBF24" fill-opacity="0.72">IRQ_24/7</text>
+
+    <!-- Hero Cyberpunk MCU Chip -->
+    <g filter="url(#neonSoft)">
+      <!-- Glowing Pins -->
+      <g stroke="#38BDF8" stroke-width="3" stroke-linecap="round">
+        <!-- Top Pins -->
+        <line x1="710" y1="96" x2="710" y2="76"/>
+        <line x1="730" y1="96" x2="730" y2="76"/>
+        <line x1="750" y1="96" x2="750" y2="76"/>
+        <line x1="770" y1="96" x2="770" y2="76"/>
+        <line x1="790" y1="96" x2="790" y2="76"/>
+        <line x1="810" y1="96" x2="810" y2="76"/>
+        <!-- Bottom Pins -->
+        <line x1="710" y1="224" x2="710" y2="244"/>
+        <line x1="730" y1="224" x2="730" y2="244"/>
+        <line x1="750" y1="224" x2="750" y2="244"/>
+        <line x1="770" y1="224" x2="770" y2="244"/>
+        <line x1="790" y1="224" x2="790" y2="244"/>
+        <line x1="810" y1="224" x2="810" y2="244"/>
+        <!-- Left Pins -->
+        <line x1="690" y1="115" x2="670" y2="115"/>
+        <line x1="690" y1="133" x2="670" y2="133"/>
+        <line x1="690" y1="151" x2="670" y2="151"/>
+        <line x1="690" y1="169" x2="670" y2="169"/>
+        <line x1="690" y1="187" x2="670" y2="187"/>
+        <line x1="690" y1="205" x2="670" y2="205"/>
+        <!-- Right Pins -->
+        <line x1="830" y1="115" x2="850" y2="115"/>
+        <line x1="830" y1="133" x2="850" y2="133"/>
+        <line x1="830" y1="151" x2="850" y2="151"/>
+        <line x1="830" y1="169" x2="850" y2="169"/>
+        <line x1="830" y1="187" x2="850" y2="187"/>
+        <line x1="830" y1="205" x2="850" y2="205"/>
+      </g>
+
+      <!-- Chip Outer Package -->
+      <rect x="690" y="96" width="140" height="128" rx="14" fill="url(#chipBody)" stroke="url(#chipBorder)" stroke-width="2.2"/>
+      <!-- Pin-1 Orientation Dot -->
+      <circle cx="703" cy="109" r="3.6" fill="#FF2E97"/>
+
+      <!-- Inner Silicon Core -->
+      <rect x="708" y="116" width="104" height="88" rx="8" fill="#070C18" stroke="#1E3A5F" stroke-width="1.2"/>
+      <text x="760" y="138" text-anchor="middle" class="mono" font-size="9.5" fill="#00F5FF" letter-spacing="1.2">CORTEX-M4</text>
+      <text x="760" y="164" text-anchor="middle" class="mono" font-size="20" font-weight="800" fill="#F8FAFC" letter-spacing="2">WUWEI</text>
+      <text x="760" y="180" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">F407 · AI CORE</text>
+
+      <!-- Status LEDs -->
+      <circle class="dot-online" cx="742" cy="194" r="3" fill="#22C55E"/>
+      <circle class="led-tx" cx="760" cy="194" r="3" fill="#00F5FF"/>
+      <circle class="led-rx" cx="778" cy="194" r="3" fill="#FF2E97"/>
+    </g>
+
+    <!-- Top HUD Status Bar -->
+    <g>
+      <rect x="36" y="20" width="246" height="24" rx="12" fill="#0D192F" stroke="#1E3A5F" stroke-width="1"/>
+      <circle class="dot-online" cx="50" cy="32" r="4" fill="#22C55E"/>
+      <text x="62" y="36" class="mono" font-size="11" fill="#A5F3FC">SYS.ONLINE // STM32 × AI × WEB</text>
+
+      <text x="912" y="36" text-anchor="end" class="mono" font-size="11" fill="#64748B">NODE: <tspan fill="#94A3B8">WUWEI-103</tspan>  |  CLK: <tspan fill="#00F5FF">168 MHz</tspan></text>
+    </g>
+
+    <!-- Left Hero Identity Section -->
+    <g>
+      <!-- Terminal Prompt -->
+      <text x="40" y="84" class="mono" font-size="13" fill="#00F5FF">&gt; <tspan fill="#94A3B8">whoami --mode=cyber</tspan></text>
+      <rect class="cursor" x="206" y="72" width="8" height="14" rx="1" fill="#00F5FF"/>
+
+      <!-- Chromatic Glitch Ghost Layer -->
+      <text x="42" y="137" class="sans" font-size="48" font-weight="800" fill="#FF2E97" fill-opacity="0.28" letter-spacing="0.5">wuwei103</text>
+      <text x="38" y="135" class="sans" font-size="48" font-weight="800" fill="#00F5FF" fill-opacity="0.28" letter-spacing="0.5">wuwei103</text>
+
+      <!-- Main Crisp Title -->
+      <text x="40" y="136" class="sans" font-size="48" font-weight="800" letter-spacing="0.5">
+        <tspan fill="url(#titleGrad)">wuwei103</tspan>
+        <tspan dx="12" font-size="30" font-weight="700" fill="#E2E8F0">· 五味</tspan>
+      </text>
+
+      <!-- Role Subtitle -->
+      <text x="40" y="172" class="sans" font-size="16" font-weight="500" fill="#CBD5E1">嵌入式工程师 · MCU 固件开发 × AI 实用工具 × Web 交互</text>
+
+      <!-- Live Oscilloscope Strip -->
+      <rect x="40" y="194" width="496" height="48" rx="10" fill="url(#scopeBg)" stroke="#1E3A5F" stroke-width="1.2"/>
+      <!-- Scope Labels -->
+      <text x="54" y="213" class="mono" font-size="10" fill="#00F5FF">CH1 PWM</text>
+      <text x="54" y="231" class="mono" font-size="10" fill="#FF2E97">CH2 SIG</text>
+      <line x1="110" y1="201" x2="110" y2="235" stroke="#1E293B" stroke-width="1"/>
+      <!-- Center Reference Line -->
+      <line x1="116" y1="218" x2="526" y2="218" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
+
+      <!-- Animated Waves Inside Scope -->
+      <g clip-path="url(#scopeClip)" fill="none" stroke-linecap="round">
+        <!-- Cyan Sine / Data Wave -->
+        <g class="wave-1">
+          <path d="M 116 218 Q 131 202, 146 218 T 176 218 T 206 218 T 236 218 T 266 218 T 296 218 T 326 218 T 356 218 T 386 218 T 416 218 T 446 218 T 476 218 T 506 218 T 536 218 T 566 218 T 596 218 T 626 218 T 656 218" stroke="#00F5FF" stroke-width="2" filter="url(#neonCyan)"/>
+        </g>
+        <!-- Magenta Square/PWM Wave -->
+        <g class="wave-2">
+          <path d="M 116 226 H 136 V 209 H 166 V 226 H 196 V 209 H 226 V 226 H 256 V 209 H 286 V 226 H 316 V 209 H 346 V 226 H 376 V 209 H 406 V 226 H 436 V 209 H 466 V 226 H 496 V 209 H 526 V 226 H 556 V 209 H 586 V 226 H 616 V 209 H 646 V 226" stroke="#FF2E97" stroke-width="1.6" stroke-opacity="0.88"/>
+        </g>
+      </g>
+
+      <!-- Bottom HUD Skill Tags -->
+      <g class="mono" font-size="11">
+        <rect x="40" y="254" width="150" height="24" rx="6" fill="#0B192C" stroke="#00F5FF" stroke-opacity="0.45"/>
+        <text x="115" y="270" text-anchor="middle" fill="#67E8F9">STM32 / FreeRTOS</text>
+
+        <rect x="202" y="254" width="166" height="24" rx="6" fill="#18122E" stroke="#8B5CF6" stroke-opacity="0.5"/>
+        <text x="285" y="270" text-anchor="middle" fill="#C4B5FD">TypeScript / Three.js</text>
+
+        <rect x="380" y="254" width="156" height="24" rx="6" fill="#231024" stroke="#FF2E97" stroke-opacity="0.45"/>
+        <text x="458" y="270" text-anchor="middle" fill="#F9A8D4">Local AI / Toolchain</text>
+      </g>
+    </g>
+
+    <!-- HUD Corner Brackets -->
+    <g fill="none" stroke-width="2.5" stroke-linecap="round">
+      <path d="M 16 32 V 16 H 32" stroke="#00F5FF"/>
+      <path d="M 928 16 H 944 V 32" stroke="#FF2E97"/>
+      <path d="M 16 268 V 284 H 32" stroke="#7C3AED"/>
+      <path d="M 928 284 H 944 V 268" stroke="#00F5FF"/>
+    </g>
+  </g>
+
+  <!-- Outer Neon Frame -->
+  <rect x="2" y="2" width="956" height="296" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
+</svg>

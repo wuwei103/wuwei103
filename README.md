@@ -123,14 +123,3 @@ typedef struct {
     <img alt="wuwei103 Contribution Snake" src="https://raw.githubusercontent.com/wuwei103/wuwei103/output/github-snake-dark.svg" width="100%" />
   </picture>
 </div>
-
-<br/>
-
-<!-- Animated Cyberpunk Footer (Auto Dark / Light) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-    <img alt="把复杂的系统拆开，慢慢做成可靠的东西 · wuwei103" src="assets/footer-dark.svg" width="100%" />
-  </picture>
-</div>

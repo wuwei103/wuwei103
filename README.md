@@ -32,17 +32,17 @@
 
 ```c
 typedef struct {
-    const char *handle;      // "wuwei103 · 五味"
-    const char *main_class;  // "嵌入式工程师 · MCU 固件开发"
-    const char *side_quests; // "Local AI 工具 · Three.js 3D 交互 · 全栈小产品"
-    const char *hardware;    // "STM32F407 / ARM Cortex-M / FreeRTOS / LVGL / Bootloader"
-    const char *philosophy;  // "能跑就行 -> 跑得优雅 -> 做成可靠的东西"
-} Developer_t;
+    const char *codename;    // "wuwei103 · 五味（酸甜苦辣焊锡味）"
+    const char *coordinates; // "赛博工位 0x7F000001 / 示波器荧光之下"
+    const char *fuel;        // "冰美式 + 凌晨两点的灵感 + 偶尔冒烟的板子"
+    const char *superpower;  // "把能跑的代码改崩，再凭直觉奇迹般修好"
+    const char *runtime;     // "while (alive) { build(); debug(); coffee++; }"
+} CyberpunkEntity_t;
 ```
 
-- 🔧 **硬件与底层**：每天与寄存器、中断、DMA、串口、Bootloader 打交道，写固件也折腾硬件
-- 🧠 **AI 与效率工具**：热衷端侧 / 本地 AI 硬件测算、工作流插件与顺手的工程小工具
-- 🌐 **创意 Web 交互**：业余喜欢用 TypeScript / Three.js / Vue / Astro 把脑海里的点子做成能直接跑起来的网页
+- 🛰️ **日常出没**：左手电烙铁、右手快捷键，在底层硬件与赛博荒原之间反复横跳
+- 🧪 **神秘爱好**：擅长把三小时能写完的东西折腾三天，顺手再造两个自己很爽的赛博小轮子
+- 🎲 **生存法则**：遇到 Bug 先重启，重启不行喝口水；要是莫名其妙好了——**千万别再动那行代码**
 
 ---
 
@@ -63,20 +63,6 @@ typedef struct {
 | **🔌 嵌入式 & MCU** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-004482?style=flat-square&logo=cplusplus&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-096BAA?style=flat-square&logo=arm&logoColor=white) ![LVGL](https://img.shields.io/badge/LVGL-7C3AED?style=flat-square&logo=espressif&logoColor=white) ![Keil MDK](https://img.shields.io/badge/Keil%20MDK-2E6DB4?style=flat-square&logo=arm&logoColor=white) ![J-Link](https://img.shields.io/badge/J--Link-E4002B?style=flat-square&logo=segger&logoColor=white) ![Bus](https://img.shields.io/badge/UART%20%7C%20SPI%20%7C%20I2C%20%7C%20DMA-0F766E?style=flat-square) |
 | **🌐 Web & 3D 交互** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Three.js](https://img.shields.io/badge/Three.js-0B1020?style=flat-square&logo=threedotjs&logoColor=00F5FF) ![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
 | **🤖 AI & 脚本工具链** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
-
----
-
-## 📦 `DEPLOYED.MODULES` // 精选项目
-
-| 项目 | 简介 | 技术栈 |
-| :--- | :--- | :--- |
-| 🧠 **[local-ai-vram](https://github.com/wuwei103/local-ai-vram)** | 本地 AI 硬件显存测算与多网站大模型跑分对比工具站 | `TypeScript` `Local AI` |
-| 🗺️ **[qust-3d](https://github.com/wuwei103/qust-3d)** | 青岛科技大学高密、崂山、四方三校区 3D 校园漫游（单文件离线网页，含航拍与第一人称步行模式） | `Three.js` `WebGL` |
-| 📟 **[STM32F407_data_terminal](https://github.com/wuwei103/STM32F407_data_terminal)** | STM32F407 四通道触摸数据采集终端 — HAL + FreeRTOS + LVGL + Bootloader + SD 卡日志 | `C` `STM32` `FreeRTOS` |
-| 📚 **[wuwei-blog](https://github.com/wuwei103/wuwei-blog)** | 「五味书房」个人开源数字书房：嵌入式工程笔记、端侧 AI 实验与项目档案 | `Astro` `MDX` |
-| 🎯 **[zhian-study](https://github.com/wuwei103/zhian-study)** | 「知岸」学习记录、计划打卡与复习复盘工具 | `Vue` `Web` |
-| 🔌 **[dsh-session-log-import](https://github.com/wuwei103/dsh-session-log-import)** | 会话日志导入插件 — 导出的会话 ZIP 一步还原本地会话、子会话与附件 | `JavaScript` `Plugin` |
-| ⚙️ **[Ring-Buffer](https://github.com/wuwei103/Ring-Buffer)** & **[lv_lib_gif-release-v7](https://github.com/wuwei103/lv_lib_gif-release-v7)** | 嵌入式通用环形缓冲区实现与 LVGL v7 以下版本 GIF 解码库 | `C` `Embedded` |
 
 ---
 

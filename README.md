@@ -16,14 +16,6 @@
   <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=00F5FF&center=true&vCenter=true&width=760&height=42&lines=%E2%9A%A1+%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%9B%BA%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88+%C2%B7+%E6%AF%8F%E5%A4%A9%E4%B8%8E%E5%AF%84%E5%AD%98%E5%99%A8%E3%80%81%E4%B8%AD%E6%96%AD%E3%80%81DMA+%E6%89%93%E4%BA%A4%E9%81%93;%F0%9F%9A%80+%E4%BB%8E%E8%A3%B8%E6%9C%BA%E5%88%B0+FreeRTOS+%C2%B7+%E4%BB%8E+STM32+%E5%88%B0+Local+AI+%E4%B8%8E+Three.js;%F0%9F%9B%A0%EF%B8%8F+%E6%8A%8A%E5%A4%8D%E6%9D%82%E7%9A%84%E7%B3%BB%E7%BB%9F%E6%8B%86%E5%BC%80%EF%BC%8C%E6%85%A2%E6%85%A2%E5%81%9A%E6%88%90%E5%8F%AF%E9%9D%A0%E7%9A%84%E4%B8%9C%E8%A5%BF;%F0%9F%93%A1+NODE+WUWEI-103+ONLINE+%C2%B7+%E6%AC%A2%E8%BF%8E%E4%BA%A4%E6%B5%81%E7%A1%AC%E6%A0%B8%E6%8A%98%E8%85%BE" />
 </picture>
 
-<br/>
-
-<!-- Status & Contact Badges -->
-[![Followers](https://img.shields.io/github/followers/wuwei103?label=Followers&style=for-the-badge&color=00B8D4&labelColor=0B1020&logo=github&logoColor=00F5FF)](https://github.com/wuwei103?tab=followers)
-[![Stars](https://img.shields.io/github/stars/wuwei103?affiliations=OWNER&label=Stars&style=for-the-badge&color=FF2E97&labelColor=0B1020&logo=sparkpost&logoColor=FF2E97)](https://github.com/wuwei103?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=wuwei103&label=VIEWS&style=for-the-badge&color=7C3AED&abbreviated=true)](https://github.com/wuwei103)
-[![Email](https://img.shields.io/badge/Email-1035945832%40qq.com-0B1020?style=for-the-badge&logo=gmail&logoColor=FF2E97&labelColor=1E293B)](mailto:1035945832@qq.com)
-
 </div>
 
 ---
